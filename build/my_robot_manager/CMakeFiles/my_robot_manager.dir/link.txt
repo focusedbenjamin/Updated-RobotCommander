@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC   -shared -Wl,-soname,libmy_robot_manager.so -o /home/user/catkin_ws/devel/lib/libmy_robot_manager.so CMakeFiles/my_robot_manager.dir/src/robot_manager.cpp.o 

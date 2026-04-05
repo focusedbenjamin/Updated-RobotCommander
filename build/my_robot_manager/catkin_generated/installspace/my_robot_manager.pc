@@ -1,0 +1,8 @@
+prefix=/home/user/catkin_ws/install
+
+Name: my_robot_manager
+Description: Description of my_robot_manager
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib -lmy_robot_manager
+Requires: roscpp nav_msgs std_srvs
