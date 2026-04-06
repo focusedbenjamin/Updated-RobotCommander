@@ -857,19 +857,6 @@ system_information_test/fast:
 .PHONY : system_information_test/fast
 
 #=============================================================================
-# Target rules for targets named robot_manager_base_class_test_node
-
-# Build rule for target.
-robot_manager_base_class_test_node: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 robot_manager_base_class_test_node
-.PHONY : robot_manager_base_class_test_node
-
-# fast build rule for target.
-robot_manager_base_class_test_node/fast:
-	$(MAKE) -f robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/build.make robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/build
-.PHONY : robot_manager_base_class_test_node/fast
-
-#=============================================================================
 # Target rules for targets named robot_manager_inheritance
 
 # Build rule for target.
@@ -881,6 +868,19 @@ robot_manager_inheritance: cmake_check_build_system
 robot_manager_inheritance/fast:
 	$(MAKE) -f robot_manager_inheritance/CMakeFiles/robot_manager_inheritance.dir/build.make robot_manager_inheritance/CMakeFiles/robot_manager_inheritance.dir/build
 .PHONY : robot_manager_inheritance/fast
+
+#=============================================================================
+# Target rules for targets named mobile_robot_robot_manager_node
+
+# Build rule for target.
+mobile_robot_robot_manager_node: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 mobile_robot_robot_manager_node
+.PHONY : mobile_robot_robot_manager_node
+
+# fast build rule for target.
+mobile_robot_robot_manager_node/fast:
+	$(MAKE) -f robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/build.make robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/build
+.PHONY : mobile_robot_robot_manager_node/fast
 
 #=============================================================================
 # Target rules for targets named _catkin_empty_exported_target
@@ -961,8 +961,8 @@ help:
 	@echo "... robot_position_as_array"
 	@echo "... robot_manager_composition_node"
 	@echo "... system_information_test"
-	@echo "... robot_manager_base_class_test_node"
 	@echo "... robot_manager_inheritance"
+	@echo "... mobile_robot_robot_manager_node"
 	@echo "... _catkin_empty_exported_target"
 .PHONY : help
 

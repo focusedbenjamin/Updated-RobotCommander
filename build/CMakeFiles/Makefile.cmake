@@ -296,7 +296,7 @@ set(CMAKE_DEPEND_INFO_FILES
   "exercises_unit_2/CMakeFiles/robot_position_as_array.dir/DependInfo.cmake"
   "robot_manager_composition/CMakeFiles/robot_manager_composition_node.dir/DependInfo.cmake"
   "robot_manager_composition/CMakeFiles/system_information_test.dir/DependInfo.cmake"
-  "robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/DependInfo.cmake"
   "robot_manager_inheritance/CMakeFiles/robot_manager_inheritance.dir/DependInfo.cmake"
+  "robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/DependInfo.cmake"
   "robot_manager_inheritance/CMakeFiles/_catkin_empty_exported_target.dir/DependInfo.cmake"
   )

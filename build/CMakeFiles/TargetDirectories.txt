@@ -114,6 +114,6 @@
 /home/user/catkin_ws/build/robot_manager_inheritance/CMakeFiles/rebuild_cache.dir
 /home/user/catkin_ws/build/robot_manager_inheritance/CMakeFiles/edit_cache.dir
 /home/user/catkin_ws/build/robot_manager_inheritance/CMakeFiles/test.dir
-/home/user/catkin_ws/build/robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir
 /home/user/catkin_ws/build/robot_manager_inheritance/CMakeFiles/robot_manager_inheritance.dir
+/home/user/catkin_ws/build/robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir
 /home/user/catkin_ws/build/robot_manager_inheritance/CMakeFiles/_catkin_empty_exported_target.dir

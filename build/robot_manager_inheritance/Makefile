@@ -168,21 +168,6 @@ depend:
 .PHONY : depend
 
 # Convenience name for target.
-robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/rule:
-	cd /home/user/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/rule
-.PHONY : robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/rule
-
-# Convenience name for target.
-robot_manager_base_class_test_node: robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/rule
-
-.PHONY : robot_manager_base_class_test_node
-
-# fast build rule for target.
-robot_manager_base_class_test_node/fast:
-	cd /home/user/catkin_ws/build && $(MAKE) -f robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/build.make robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/build
-.PHONY : robot_manager_base_class_test_node/fast
-
-# Convenience name for target.
 robot_manager_inheritance/CMakeFiles/robot_manager_inheritance.dir/rule:
 	cd /home/user/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 robot_manager_inheritance/CMakeFiles/robot_manager_inheritance.dir/rule
 .PHONY : robot_manager_inheritance/CMakeFiles/robot_manager_inheritance.dir/rule
@@ -196,6 +181,21 @@ robot_manager_inheritance: robot_manager_inheritance/CMakeFiles/robot_manager_in
 robot_manager_inheritance/fast:
 	cd /home/user/catkin_ws/build && $(MAKE) -f robot_manager_inheritance/CMakeFiles/robot_manager_inheritance.dir/build.make robot_manager_inheritance/CMakeFiles/robot_manager_inheritance.dir/build
 .PHONY : robot_manager_inheritance/fast
+
+# Convenience name for target.
+robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/rule:
+	cd /home/user/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/rule
+.PHONY : robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/rule
+
+# Convenience name for target.
+mobile_robot_robot_manager_node: robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/rule
+
+.PHONY : mobile_robot_robot_manager_node
+
+# fast build rule for target.
+mobile_robot_robot_manager_node/fast:
+	cd /home/user/catkin_ws/build && $(MAKE) -f robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/build.make robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/build
+.PHONY : mobile_robot_robot_manager_node/fast
 
 # Convenience name for target.
 robot_manager_inheritance/CMakeFiles/_catkin_empty_exported_target.dir/rule:
@@ -218,7 +218,6 @@ src/base_robot_manager.o: src/base_robot_manager.cpp.o
 
 # target to build an object file
 src/base_robot_manager.cpp.o:
-	cd /home/user/catkin_ws/build && $(MAKE) -f robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/build.make robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/src/base_robot_manager.cpp.o
 	cd /home/user/catkin_ws/build && $(MAKE) -f robot_manager_inheritance/CMakeFiles/robot_manager_inheritance.dir/build.make robot_manager_inheritance/CMakeFiles/robot_manager_inheritance.dir/src/base_robot_manager.cpp.o
 .PHONY : src/base_robot_manager.cpp.o
 
@@ -228,7 +227,6 @@ src/base_robot_manager.i: src/base_robot_manager.cpp.i
 
 # target to preprocess a source file
 src/base_robot_manager.cpp.i:
-	cd /home/user/catkin_ws/build && $(MAKE) -f robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/build.make robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/src/base_robot_manager.cpp.i
 	cd /home/user/catkin_ws/build && $(MAKE) -f robot_manager_inheritance/CMakeFiles/robot_manager_inheritance.dir/build.make robot_manager_inheritance/CMakeFiles/robot_manager_inheritance.dir/src/base_robot_manager.cpp.i
 .PHONY : src/base_robot_manager.cpp.i
 
@@ -238,36 +236,62 @@ src/base_robot_manager.s: src/base_robot_manager.cpp.s
 
 # target to generate assembly for a file
 src/base_robot_manager.cpp.s:
-	cd /home/user/catkin_ws/build && $(MAKE) -f robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/build.make robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/src/base_robot_manager.cpp.s
 	cd /home/user/catkin_ws/build && $(MAKE) -f robot_manager_inheritance/CMakeFiles/robot_manager_inheritance.dir/build.make robot_manager_inheritance/CMakeFiles/robot_manager_inheritance.dir/src/base_robot_manager.cpp.s
 .PHONY : src/base_robot_manager.cpp.s
 
-src/base_robot_manager_node.o: src/base_robot_manager_node.cpp.o
+src/mobile_robot_robot_manager.o: src/mobile_robot_robot_manager.cpp.o
 
-.PHONY : src/base_robot_manager_node.o
+.PHONY : src/mobile_robot_robot_manager.o
 
 # target to build an object file
-src/base_robot_manager_node.cpp.o:
-	cd /home/user/catkin_ws/build && $(MAKE) -f robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/build.make robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/src/base_robot_manager_node.cpp.o
-.PHONY : src/base_robot_manager_node.cpp.o
+src/mobile_robot_robot_manager.cpp.o:
+	cd /home/user/catkin_ws/build && $(MAKE) -f robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/build.make robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/src/mobile_robot_robot_manager.cpp.o
+.PHONY : src/mobile_robot_robot_manager.cpp.o
 
-src/base_robot_manager_node.i: src/base_robot_manager_node.cpp.i
+src/mobile_robot_robot_manager.i: src/mobile_robot_robot_manager.cpp.i
 
-.PHONY : src/base_robot_manager_node.i
+.PHONY : src/mobile_robot_robot_manager.i
 
 # target to preprocess a source file
-src/base_robot_manager_node.cpp.i:
-	cd /home/user/catkin_ws/build && $(MAKE) -f robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/build.make robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/src/base_robot_manager_node.cpp.i
-.PHONY : src/base_robot_manager_node.cpp.i
+src/mobile_robot_robot_manager.cpp.i:
+	cd /home/user/catkin_ws/build && $(MAKE) -f robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/build.make robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/src/mobile_robot_robot_manager.cpp.i
+.PHONY : src/mobile_robot_robot_manager.cpp.i
 
-src/base_robot_manager_node.s: src/base_robot_manager_node.cpp.s
+src/mobile_robot_robot_manager.s: src/mobile_robot_robot_manager.cpp.s
 
-.PHONY : src/base_robot_manager_node.s
+.PHONY : src/mobile_robot_robot_manager.s
 
 # target to generate assembly for a file
-src/base_robot_manager_node.cpp.s:
-	cd /home/user/catkin_ws/build && $(MAKE) -f robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/build.make robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/src/base_robot_manager_node.cpp.s
-.PHONY : src/base_robot_manager_node.cpp.s
+src/mobile_robot_robot_manager.cpp.s:
+	cd /home/user/catkin_ws/build && $(MAKE) -f robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/build.make robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/src/mobile_robot_robot_manager.cpp.s
+.PHONY : src/mobile_robot_robot_manager.cpp.s
+
+src/mobile_robot_robot_manager_node.o: src/mobile_robot_robot_manager_node.cpp.o
+
+.PHONY : src/mobile_robot_robot_manager_node.o
+
+# target to build an object file
+src/mobile_robot_robot_manager_node.cpp.o:
+	cd /home/user/catkin_ws/build && $(MAKE) -f robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/build.make robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/src/mobile_robot_robot_manager_node.cpp.o
+.PHONY : src/mobile_robot_robot_manager_node.cpp.o
+
+src/mobile_robot_robot_manager_node.i: src/mobile_robot_robot_manager_node.cpp.i
+
+.PHONY : src/mobile_robot_robot_manager_node.i
+
+# target to preprocess a source file
+src/mobile_robot_robot_manager_node.cpp.i:
+	cd /home/user/catkin_ws/build && $(MAKE) -f robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/build.make robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/src/mobile_robot_robot_manager_node.cpp.i
+.PHONY : src/mobile_robot_robot_manager_node.cpp.i
+
+src/mobile_robot_robot_manager_node.s: src/mobile_robot_robot_manager_node.cpp.s
+
+.PHONY : src/mobile_robot_robot_manager_node.s
+
+# target to generate assembly for a file
+src/mobile_robot_robot_manager_node.cpp.s:
+	cd /home/user/catkin_ws/build && $(MAKE) -f robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/build.make robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/src/mobile_robot_robot_manager_node.cpp.s
+.PHONY : src/mobile_robot_robot_manager_node.cpp.s
 
 # Help Target
 help:
@@ -282,15 +306,18 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... edit_cache"
 	@echo "... test"
-	@echo "... robot_manager_base_class_test_node"
 	@echo "... robot_manager_inheritance"
+	@echo "... mobile_robot_robot_manager_node"
 	@echo "... _catkin_empty_exported_target"
 	@echo "... src/base_robot_manager.o"
 	@echo "... src/base_robot_manager.i"
 	@echo "... src/base_robot_manager.s"
-	@echo "... src/base_robot_manager_node.o"
-	@echo "... src/base_robot_manager_node.i"
-	@echo "... src/base_robot_manager_node.s"
+	@echo "... src/mobile_robot_robot_manager.o"
+	@echo "... src/mobile_robot_robot_manager.i"
+	@echo "... src/mobile_robot_robot_manager.s"
+	@echo "... src/mobile_robot_robot_manager_node.o"
+	@echo "... src/mobile_robot_robot_manager_node.i"
+	@echo "... src/mobile_robot_robot_manager_node.s"
 .PHONY : help
 
 

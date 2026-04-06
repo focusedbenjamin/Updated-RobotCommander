@@ -4,8 +4,8 @@ set(CMAKE_DEPENDS_LANGUAGES
   )
 # The set of files for implicit dependencies of each language:
 set(CMAKE_DEPENDS_CHECK_CXX
-  "/home/user/catkin_ws/src/robot_manager_inheritance/src/base_robot_manager.cpp" "/home/user/catkin_ws/build/robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/src/base_robot_manager.cpp.o"
-  "/home/user/catkin_ws/src/robot_manager_inheritance/src/base_robot_manager_node.cpp" "/home/user/catkin_ws/build/robot_manager_inheritance/CMakeFiles/robot_manager_base_class_test_node.dir/src/base_robot_manager_node.cpp.o"
+  "/home/user/catkin_ws/src/robot_manager_inheritance/src/mobile_robot_robot_manager.cpp" "/home/user/catkin_ws/build/robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/src/mobile_robot_robot_manager.cpp.o"
+  "/home/user/catkin_ws/src/robot_manager_inheritance/src/mobile_robot_robot_manager_node.cpp" "/home/user/catkin_ws/build/robot_manager_inheritance/CMakeFiles/mobile_robot_robot_manager_node.dir/src/mobile_robot_robot_manager_node.cpp.o"
   )
 set(CMAKE_CXX_COMPILER_ID "GNU")
 

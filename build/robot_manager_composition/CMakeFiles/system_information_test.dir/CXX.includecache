@@ -30,3 +30,7 @@ cstdlib
 cstring
 -
 
+/home/user/catkin_ws/src/robot_manager_composition/src/system_information_test_executable.cpp
+robot_manager_composition/system_information.h
+/home/user/catkin_ws/src/robot_manager_composition/src/robot_manager_composition/system_information.h
+
